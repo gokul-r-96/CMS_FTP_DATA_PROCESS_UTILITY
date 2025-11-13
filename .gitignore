@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.log
+*.db
+*.exe
+*.zip
+*.rar
+dist/
+build/
+secrets/
+venv/
